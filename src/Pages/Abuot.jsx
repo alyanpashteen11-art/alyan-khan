@@ -11,6 +11,7 @@ const Abuot = () => {
 
                 <h1>Welcome Back!</h1>
                 <input type="" />
+                <h1>alyan pashteen mazoor pasheen </h1>
 
 
             </div>
